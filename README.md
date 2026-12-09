@@ -4,21 +4,23 @@ JSON file of destiny.gg emotes.
 
 ## Example
 
-``` javascript
-var emotes = require('destiny.gg-emotes');
-// => ['DRAVEWIN', ..., 'nathanFeels']
+```javascript
+import { emotes } from 'destiny.gg-emotes';
+
+emotes;
+// => ['Abathur', 'AbaW', 'AMAZIN', ...]
 ```
 
 ## Installation
 
-``` bash
+```bash
 $ npm install destiny.gg-emotes
 ```
 
 ## API
 
-``` javascript
-var emotes = require('destiny.gg-emotes');
+```javascript
+import { emotes } from 'destiny.gg-emotes';
 ```
 
 ### `emotes`
